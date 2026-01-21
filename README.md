@@ -152,3 +152,4 @@ srun torchrun run_class_finetuning.py \
   --dataset SEED-V \
   --model labram_base_patch200_200 \
   [other training arguments]
+```
